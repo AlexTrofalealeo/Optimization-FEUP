@@ -1,0 +1,55 @@
+=== Production Plan ===
+Total Cost: 24.5
+	Delay Cost: 1
+	Failure Cost: 10
+	Setup Cost: 13.5
+
+=== Order Delivery Results ===
+_______________________________________________________________________________
+[ Product: 1, Requested Week: 1 ](Qty: 120) -> ON TIME
+[ Product: 1, Requested Week: 2 ](Qty: 120) -> PRE-PRODUCED (Produced now: 200)
+[ Product: 2, Requested Week: 1 ](Qty: 200) -> ON TIME
+[ Product: 2, Requested Week: 4 ](Qty: 200) -> PRE-PRODUCED (Produced now: 21)
+[ Product: 3, Requested Week: 1 ](Qty: 100) -> FAILED
+_______________________________________________________________________________
+[ Product: 1, Requested Week: 2 ](Qty: 200) -> ON TIME
+[ Product: 2, Requested Week: 2 ](Qty: 150) -> ON TIME
+[ Product: 2, Requested Week: 4 ](Qty: 150) -> PRE-PRODUCED (Produced now: 109)
+[ Product: 3, Requested Week: 2 ](Qty: 200) -> FAILED
+[ Product: 6, Requested Week: 2 ](Qty: 50) -> ON TIME
+[ Product: 6, Requested Week: 3 ](Qty: 50) -> PRE-PRODUCED (Produced now: 50)
+[ Product: 6, Requested Week: 4 ](Qty: 50) -> PRE-PRODUCED (Produced now: 80)
+_______________________________________________________________________________
+[ Product: 3, Requested Week: 3 ](Qty: 250) -> ON TIME
+[ Product: 4, Requested Week: 3 ](Qty: 100) -> ON TIME
+[ Product: 4, Requested Week: 4 ](Qty: 100) -> PRE-PRODUCED (Produced now: 80)
+[ Product: 5, Requested Week: 3 ](Qty: 150) -> LATE (Week: 4)
+[ Product: 6, Requested Week: 3 ](Qty: 50) -> ON TIME
+_______________________________________________________________________________
+[ Product: 1, Requested Week: 4 ](Qty: 100) -> ON TIME
+[ Product: 2, Requested Week: 4 ](Qty: 130) -> ON TIME
+[ Product: 4, Requested Week: 4 ](Qty: 80) -> ON TIME
+[ Product: 5, Requested Week: 4 ](Qty: 100) -> ON TIME
+[ Product: 6, Requested Week: 4 ](Qty: 80) -> ON TIME
+_______________________________________________________________________________
+
+=== Orders Delivered Late ===
+[ Product: 5, Requested Week: 3 ] -> delivered late (LATE)
+
+=== Orders Failed ===
+[ Product: 3, Requested Week: 1 ] -> NOT delivered (FAILED)
+[ Product: 3, Requested Week: 2 ] -> NOT delivered (FAILED)
+
+=== Products Produced Per Week ===
+Week 1:
+  Product 1
+  Product 2
+Week 2:
+  Product 2
+  Product 6
+Week 3:
+  Product 3
+  Product 4
+Week 4:
+  Product 1
+  Product 5

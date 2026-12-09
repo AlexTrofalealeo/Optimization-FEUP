@@ -1,0 +1,34 @@
+INSTANCE 1:
+
+// solution (optimal) with objective 31757.1428571429
+// Quality There are no bound infeasibilities.
+// There are no reduced-cost infeasibilities.
+// Maximum Ax-b residual              = 2.27374e-13
+// Maximum c-B'pi residual            = 1.42109e-14
+// Maximum |x|                        = 271.429
+// Maximum |slack|                    = 1942.86
+// Maximum |pi|                       = 16.7143
+// Maximum |red-cost|                 = 39.4286
+// Condition number of unscaled basis = 1.6e+01
+// 
+
+amount = [271.43
+         0];
+
+
+INSTANCE 2:
+
+// solution (optimal) with objective 40500
+// Quality There are no bound infeasibilities.
+// There are no reduced-cost infeasibilities.
+// Max. unscaled (scaled) Ax-b resid.          = 2.27374e-13 (2.84217e-14)
+// Max. unscaled (scaled) c-B'pi resid.        = 0 (0)
+// Max. unscaled (scaled) |x|                  = 183.784 (183.784)
+// Max. unscaled (scaled) |slack|              = 1921.62 (240.203)
+// Max. unscaled (scaled) |pi|                 = 22.5 (180)
+// Max. unscaled (scaled) |red-cost|           = 54 (54)
+// Condition number of scaled basis            = 7.1e+00
+// 
+
+amount = [35.135
+         0 183.78];

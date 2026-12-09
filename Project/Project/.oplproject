@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="ASCII"?><project>
+    	
+    <version>1.0</version>
+    	
+    <configs>
+        		
+        <config default="true" name="Configuration1" category="opl">
+            			
+            <ref name="Project.mod" type="model">
+			</ref>
+            			
+            <ref name="Project.ops" type="setting">
+			</ref>
+            			
+            <ref name="Project.dat" type="data">
+			</ref>
+            		
+        </config>
+        		
+        <config default="false" name="Configuration_b1" category="opl">
+            			
+            <ref name="Project-task-b1.mod" type="model">
+			</ref>
+            			
+            <ref name="Project-task-b1.dat" type="data">
+			</ref>
+            			
+            <ref name="Project.ops" type="setting">
+			</ref>
+            		
+        </config>
+        		
+        <config default="false" name="Configuration_b2" category="opl">
+            			
+            <ref name="Project-task-b2.mod" type="model">
+			</ref>
+            			
+            <ref name="Project-task-b2.dat" type="data">
+			</ref>
+            			
+            <ref name="Project.ops" type="setting">
+			</ref>
+            		
+        </config>
+        		
+        <config default="false" name="Configuration_b3" category="opl">
+            			
+            <ref name="Project-task-b3.mod" type="model">
+			</ref>
+            			
+            <ref name="Project.ops" type="setting">
+			</ref>
+            			
+            <ref name="Project-task-b3.dat" type="data">
+			</ref>
+            		
+        </config>
+        		
+        <config default="false" name="Configuration_b4" category="opl">
+            			
+            <ref name="Project-task-b4.mod" type="model">
+			</ref>
+            			
+            <ref name="Project.ops" type="setting">
+			</ref>
+            			
+            <ref name="Project-task-b4.dat" type="data">
+			</ref>
+            		
+        </config>
+        		
+        <config default="false" name="Configuration_c1" category="opl">
+            			
+            <ref name="Project-task-c1.mod" type="model">
+			</ref>
+            			
+            <ref name="Project.ops" type="setting">
+			</ref>
+            			
+            <ref name="Project.dat" type="data">
+			</ref>
+            		
+        </config>
+        		
+        <config default="false" name="Configuration_c2" category="opl">
+            			
+            <ref name="Project-task-c2.mod" type="model">
+			</ref>
+            			
+            <ref name="Project.ops" type="setting">
+			</ref>
+            			
+            <ref name="Project.dat" type="data">
+			</ref>
+            		
+        </config>
+        		
+        <config default="false" name="Configuration_c3" category="opl">
+            			
+            <ref name="Project-task-c3.mod" type="model">
+			</ref>
+            			
+            <ref name="Project.ops" type="setting">
+			</ref>
+            			
+            <ref name="Project.dat" type="data">
+			</ref>
+            		
+        </config>
+        		
+        <config default="false" name="Configuration_c4" category="opl">
+            			
+            <ref name="Project-task-c4.mod" type="model">
+			</ref>
+            			
+            <ref name="Project.ops" type="setting">
+			</ref>
+            			
+            <ref name="Project.dat" type="data">
+			</ref>
+            		
+        </config>
+        	
+    </configs>
+    	
+
+</project>

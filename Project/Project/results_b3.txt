@@ -1,0 +1,58 @@
+=== Production Plan ===
+Total Cost: 33
+	Delay Cost: 11
+	Failure Cost: 0
+	Setup Cost: 22
+
+=== Order Delivery Results ===
+____________________________________________________________
+[ Product: 1, Requested Week: 1 ](Qty: 120) -> ON TIME
+[ Product: 2, Requested Week: 1 ](Qty: 200) -> ON TIME
+[ Product: 3, Requested Week: 1 ](Qty: 100) -> ON TIME
+____________________________________________________________
+[ Product: 1, Requested Week: 2 ](Qty: 200) -> ON TIME
+[ Product: 2, Requested Week: 2 ](Qty: 150) -> LATE (Week: 4)
+[ Product: 3, Requested Week: 2 ](Qty: 200) -> ON TIME
+[ Product: 6, Requested Week: 2 ](Qty: 50) -> LATE (Week: 5)
+____________________________________________________________
+[ Product: 3, Requested Week: 3 ](Qty: 250) -> ON TIME
+[ Product: 4, Requested Week: 3 ](Qty: 100) -> ON TIME
+[ Product: 5, Requested Week: 3 ](Qty: 150) -> LATE (Week: 5)
+[ Product: 6, Requested Week: 3 ](Qty: 50) -> ON TIME
+____________________________________________________________
+[ Product: 1, Requested Week: 4 ](Qty: 100) -> ON TIME
+[ Product: 2, Requested Week: 4 ](Qty: 130) -> ON TIME
+[ Product: 4, Requested Week: 4 ](Qty: 80) -> ON TIME
+[ Product: 5, Requested Week: 4 ](Qty: 100) -> LATE (Week: 5)
+[ Product: 6, Requested Week: 4 ](Qty: 80) -> LATE (Week: 5)
+____________________________________________________________
+____________________________________________________________
+
+=== Orders Delivered Late ===
+[ Product: 2, Requested Week: 2 ] -> delivered late (LATE)
+[ Product: 6, Requested Week: 2 ] -> delivered late (LATE)
+[ Product: 5, Requested Week: 3 ] -> delivered late (LATE)
+[ Product: 5, Requested Week: 4 ] -> delivered late (LATE)
+[ Product: 6, Requested Week: 4 ] -> delivered late (LATE)
+
+=== Orders Failed ===
+
+=== Products Produced Per Week ===
+Week 1:
+  Product 1
+  Product 2
+  Product 3
+Week 2:
+  Product 1
+  Product 3
+Week 3:
+  Product 3
+  Product 4
+  Product 6
+Week 4:
+  Product 1
+  Product 2
+  Product 4
+Week 5:
+  Product 5
+  Product 6
